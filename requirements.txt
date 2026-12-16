@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+ucimlrepo>=0.0.7
+folktables>=0.0.12
+pyyaml>=6.0
+matplotlib>=3.8
